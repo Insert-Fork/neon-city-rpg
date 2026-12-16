@@ -4,6 +4,8 @@ Choices, gangs and implants in a city that never switches off.
 
 **Nothing to play yet.** The project opens, the checks run and the first tasks are waiting.
 
+**[Open the latest version in your browser](https://insert-fork.github.io/neon-city-rpg/).** It updates every time a change is accepted. For now it only shows a start screen.
+
 ## First version
 
 One street and one mission with two different endings. In the first version you can:
