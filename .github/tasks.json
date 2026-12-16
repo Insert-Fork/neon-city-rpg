@@ -46,9 +46,10 @@
         },
         {
           "title": "Neon signs and rain",
-          "what": "Signs, reflections and rain that still run well in a browser.",
-          "done": "The street runs at 60 frames per second on a normal laptop in the browser.",
-          "labels": []
+          "what": "Signs, reflections and rain that make the street look wet and alive.",
+          "done": "The street runs at 60 frames per second at 1080p on a GTX 1650.",
+          "labels": [],
+          "was": "Neon signs and rain"
         },
         {
           "title": "One implant",
@@ -57,12 +58,13 @@
           "labels": []
         },
         {
-          "title": "Play it in the browser after every change",
-          "what": "Export the game to the web from GitHub and publish it, so anyone can try the latest version from a link.",
-          "done": "Merging a change updates a public link, and the game loads and plays there.",
+          "title": "Download the latest version after every change",
+          "what": "Build the game for Windows from GitHub and publish it, so anyone can try the latest version.",
+          "done": "Merging a change updates a public download, and the game opens on Windows.",
           "labels": [
             "help wanted"
-          ]
+          ],
+          "was": "Play it in the browser after every change"
         }
       ]
     },
@@ -88,6 +90,52 @@
           "what": "Choose how you look and where you come from.",
           "done": "Where you come from changes at least one conversation.",
           "labels": []
+        }
+      ]
+    },
+    {
+      "title": "Mac",
+      "description": "Bring the game to Mac. Windows comes first, so this can go at its own pace.",
+      "note": "Part of the Mac version. Comment here before you start, so nobody else does the same work.",
+      "tasks": [
+        {
+          "title": "Build the game for Mac after every change",
+          "what": "Add a Mac build to the automatic downloads, next to the Windows one.",
+          "done": "Merging a change updates a public download, and the game opens on a Mac.",
+          "labels": [
+            "help wanted"
+          ]
+        },
+        {
+          "title": "Play it on a Mac and report what breaks",
+          "what": "Try the controls, the graphics and the sound, and note the computer you used.",
+          "done": "There is an issue for each problem, with steps to repeat it.",
+          "labels": [
+            "good first issue"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Linux",
+      "description": "Bring the game to Linux. Windows comes first, so this can go at its own pace.",
+      "note": "Part of the Linux version. Comment here before you start, so nobody else does the same work.",
+      "tasks": [
+        {
+          "title": "Build the game for Linux after every change",
+          "what": "Add a Linux build to the automatic downloads, next to the Windows one.",
+          "done": "Merging a change updates a public download, and the game opens on Linux.",
+          "labels": [
+            "help wanted"
+          ]
+        },
+        {
+          "title": "Play it on Linux and report what breaks",
+          "what": "Try the controls, the graphics and the sound, and note the computer you used.",
+          "done": "There is an issue for each problem, with steps to repeat it.",
+          "labels": [
+            "good first issue"
+          ]
         }
       ]
     }
