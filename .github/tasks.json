@@ -1,5 +1,5 @@
 {
-  "repo": "formula-racing",
+  "repo": "neon-city-rpg",
   "milestones": [
     {
       "title": "Core",
@@ -7,54 +7,54 @@
       "note": "Part of the first version. Comment here before you start, so nobody else does the same work.",
       "tasks": [
         {
-          "title": "Drive a simple car on a flat surface",
-          "what": "A box with four wheels is enough. Steering, throttle and brake, with a camera that follows.",
-          "done": "You can drive around, stop and turn with a keyboard without the car flipping or shaking.",
+          "title": "Walk and look around in first person",
+          "what": "Movement and camera for exploring a street on foot.",
+          "done": "You can explore a test area comfortably with a keyboard and mouse or a gamepad.",
           "labels": [
             "help wanted"
           ]
         },
         {
-          "title": "Gamepad and steering wheel support",
-          "what": "Analog steering, throttle and brake, with a setting for dead zone and steering range.",
-          "done": "A gamepad and a wheel with pedals both work, and you can swap between them without restarting.",
+          "title": "Conversations with choices",
+          "what": "Dialogue with answers to choose from, written in text files so writers don't need to code.",
+          "done": "A writer can add a conversation by editing one file, and tests cover that choices are remembered.",
           "labels": []
         },
         {
-          "title": "Tyre grip, braking and weight transfer",
-          "what": "Tyres should lose grip gradually, and weight should move when you brake, accelerate and turn.",
-          "done": "Braking too late makes you run wide, and tests cover stopping distance and top cornering speed.",
-          "labels": []
-        },
-        {
-          "title": "Model an original single-seater",
-          "what": "Our own design, with no real team, sponsor or existing car. Wheels have to be separate objects.",
-          "done": "A .glb of the car is in the game, with a .blend source and wheels that turn and steer.",
+          "title": "Write the first character",
+          "what": "Someone who wants something from you and isn't telling you everything.",
+          "done": "Their description and first conversation are in the game, and they sound like nobody else.",
           "labels": [
             "good first issue"
           ]
         },
         {
-          "title": "Design the first circuit",
-          "what": "An original circuit with a fast straight, a slow corner and one corner people will argue about.",
-          "done": "You can drive a full lap without getting stuck, and it has kerbs and run-off areas.",
+          "title": "Write the first mission, with two endings",
+          "what": "A short job where the choice that matters isn't labelled good or bad.",
+          "done": "Both endings can be reached and change what the character says afterwards.",
           "labels": [
             "good first issue"
           ]
         },
         {
-          "title": "Lap times and a ghost of your best lap",
-          "what": "Count laps fairly, show the current and best times, and replay the best lap as a ghost.",
-          "done": "Cutting the circuit doesn't count, the best lap survives a restart, and tests cover both.",
+          "title": "Design the first street at night",
+          "what": "Layout and light for one original street. Start with plain boxes.",
+          "done": "You can walk it end to end, and the light tells you where to go.",
+          "labels": [
+            "good first issue"
+          ]
+        },
+        {
+          "title": "Neon signs and rain",
+          "what": "Signs, reflections and rain that still run well in a browser.",
+          "done": "The street runs at 60 frames per second on a normal laptop in the browser.",
           "labels": []
         },
         {
-          "title": "Engine and tyre sound",
-          "what": "Engine sound that follows the revs, and tyres you can hear before they let go.",
-          "done": "You can tell you're about to lose grip with your eyes closed, and every sound has a clear license.",
-          "labels": [
-            "good first issue"
-          ]
+          "title": "One implant",
+          "what": "Something that changes how you explore or talk, not just a higher number.",
+          "done": "The mission plays differently with and without it.",
+          "labels": []
         },
         {
           "title": "Play it in the browser after every change",
@@ -72,21 +72,21 @@
       "note": "An idea for after the first version. Add a 👍 if you want it, and the most voted ones go first.",
       "tasks": [
         {
-          "title": "Rain",
-          "what": "A wet circuit with less grip and a line that dries.",
-          "done": "Wet and dry laps need different driving.",
+          "title": "Stealth",
+          "what": "Let people get past others without being seen.",
+          "done": "The first mission can be finished without anyone noticing you.",
           "labels": []
         },
         {
-          "title": "Race against other cars",
-          "what": "Cars controlled by the game that follow the circuit and leave you room.",
-          "done": "You can finish a five-lap race against five cars.",
+          "title": "A gang you can join",
+          "what": "A group with its own rules and a reason to say no.",
+          "done": "Joining opens one door and closes another.",
           "labels": []
         },
         {
-          "title": "Circuit editor",
-          "what": "Let people draw their own circuit and share it as a file.",
-          "done": "Someone can open and race a circuit made by another person.",
+          "title": "Create your character",
+          "what": "Choose how you look and where you come from.",
+          "done": "Where you come from changes at least one conversation.",
           "labels": []
         }
       ]
